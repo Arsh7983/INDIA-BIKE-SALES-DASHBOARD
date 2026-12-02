@@ -2,7 +2,7 @@
 
 ## 📸 Screenshot of the Project
 
-![Indian Bike Sales Dashboard](https://github.com)
+https://github.com/Arsh7983/INDIA-BIKE-SALES-DASHBOARD/blob/main/Screenshot%20from%202026-12-02%2011-05-01.png
 
 ---
 
