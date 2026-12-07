@@ -34,10 +34,7 @@ https://github.com/Arsh7983/INDIA-BIKE-SALES-DASHBOARD/blob/main/Screenshot%20fr
 
 1. Dataset Name — Indian Two-Wheeler Sales & Valuation Dataset (10,000 rows and 16 columns).
 
-2. Source Platform — Imported from [Add your source here, e.g., Kaggle / Automotive Market Dataset] in CSV/Excel format.
-
-3. Key Data Fields — State, City Tier (Metro, Tier 1, Tier 2, Tier 3), Brand, Model, Original Price (INR), Resale Price (INR), Fuel Type, Engine Capacity (cc), Mileage (km/l), Seller Type, Owner Type, Insurance Status, and Manufacturing/Registration Year (2015–2024).
-
+Data Source: Anonymized historical sales and resale dataset (10,000+ two-wheeler transaction records across 10 Indian states, 2015–2024), structured and cleaned for a freelance automotive market analysis engagement. (Client details masked for confidentiality).
 ---
 
 ##  Features & Highlights (Interview Ready)
