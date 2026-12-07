@@ -6,7 +6,7 @@ https://github.com/Arsh7983/INDIA-BIKE-SALES-DASHBOARD/blob/main/Screenshot%20fr
 
 ---
 
-## 📌 Description / Purpose
+##  Description / Purpose
 
 1. This project is an interactive Microsoft Excel dashboard analyzing 10,000 two-wheeler sales and valuation records across India.
 
@@ -16,7 +16,7 @@ https://github.com/Arsh7983/INDIA-BIKE-SALES-DASHBOARD/blob/main/Screenshot%20fr
 
 ---
 
-## 🛠️ Tech Stack & Tools Used
+##  Tech Stack & Tools Used
 
 1. Microsoft Excel — Used for data modeling, dynamic KPI cards, conditional formatting, and designing the final interactive dashboard layout.
 
@@ -30,7 +30,7 @@ https://github.com/Arsh7983/INDIA-BIKE-SALES-DASHBOARD/blob/main/Screenshot%20fr
 
 ---
 
-## 📂 Data Source
+##  Data Source
 
 1. Dataset Name — Indian Two-Wheeler Sales & Valuation Dataset (10,000 rows and 16 columns).
 
@@ -40,7 +40,7 @@ https://github.com/Arsh7983/INDIA-BIKE-SALES-DASHBOARD/blob/main/Screenshot%20fr
 
 ---
 
-## ✨ Features & Highlights (Interview Ready)
+##  Features & Highlights (Interview Ready)
 
 ### 1. Business Problem
 
@@ -90,7 +90,7 @@ https://github.com/Arsh7983/INDIA-BIKE-SALES-DASHBOARD/blob/main/Screenshot%20fr
 
 ---
 
-## 🚀 How to Use This Project
+##  How to Use This Project
 
 1. Click on the Excel workbook file (.xlsx) in this repository.
 
