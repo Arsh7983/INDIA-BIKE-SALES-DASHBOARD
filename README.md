@@ -33,7 +33,7 @@ https://github.com/Arsh7983/INDIA-BIKE-SALES-DASHBOARD/blob/main/Screenshot%20fr
 Data Source: Anonymized historical sales and resale dataset (10,000+ two-wheeler transaction records across 10 Indian states, 2015–2024), structured and cleaned for a freelance automotive market analysis engagement. (Client details masked for confidentiality).
 ---
 
-##  Features & Highlights (Interview Ready)
+##  Features & Highlights 
 
 ### 1. Business Problem
 
