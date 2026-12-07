@@ -20,13 +20,9 @@ https://github.com/Arsh7983/INDIA-BIKE-SALES-DASHBOARD/blob/main/Screenshot%20fr
 
 1. Microsoft Excel — Used for data modeling, dynamic KPI cards, conditional formatting, and designing the final interactive dashboard layout.
 
-2. Power Query (ETL) — Used for data cleaning, standardizing text formats, removing duplicates, and transforming raw columns into an analysis-ready table.
-
-3. Pivot Tables & Pivot Charts — Used to aggregate 10,000 rows of vehicle data into multi-dimensional summaries powering all charts.
+2. Pivot Tables & Pivot Charts — Used to aggregate 10,000 rows of vehicle data into multi-dimensional summaries powering all charts.
 
 4. Excel Slicers & Helper Columns — Implemented interactive cross-filtering across the entire dashboard (Seller Type, Brand, Registration Year) using a dynamic slicer helper column.
-
-5. SQL / Python (Optional Pre-processing) — Can be seamlessly integrated for querying large raw automotive databases or automating initial data validation before Excel reporting.
 
 ---
 
