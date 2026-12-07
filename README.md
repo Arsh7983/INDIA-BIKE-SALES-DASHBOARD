@@ -22,7 +22,7 @@ https://github.com/Arsh7983/INDIA-BIKE-SALES-DASHBOARD/blob/main/Screenshot%20fr
 
 2. Pivot Tables & Pivot Charts — Used to aggregate 10,000 rows of vehicle data into multi-dimensional summaries powering all charts.
 
-4. Excel Slicers & Helper Columns — Implemented interactive cross-filtering across the entire dashboard (Seller Type, Brand, Registration Year) using a dynamic slicer helper column.
+3. Excel Slicers & Helper Columns — Implemented interactive cross-filtering across the entire dashboard (Seller Type, Brand, Registration Year) using a dynamic slicer helper column.
 
 ---
 
@@ -30,7 +30,7 @@ https://github.com/Arsh7983/INDIA-BIKE-SALES-DASHBOARD/blob/main/Screenshot%20fr
 
 1. Dataset Name — Indian Two-Wheeler Sales & Valuation Dataset (10,000 rows and 16 columns).
 
-Data Source: Anonymized historical sales and resale dataset (10,000+ two-wheeler transaction records across 10 Indian states, 2015–2024), structured and cleaned for a freelance automotive market analysis engagement. (Client details masked for confidentiality).
+2. Data Source: Anonymized historical sales and resale dataset (10,000+ two-wheeler transaction records across 10 Indian states, 2015–2024), structured and cleaned for a freelance automotive market analysis engagement. (Client details masked for confidentiality).
 ---
 
 ##  Features & Highlights 
